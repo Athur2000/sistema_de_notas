@@ -1,0 +1,179 @@
+<!-- Página de teste da API -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Teste da API de Notas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .test {
+            background: white;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border-left: 4px solid #ddd;
+        }
+        .success {
+            border-left-color: #4caf50;
+            background: #f1f8f5;
+        }
+        .error {
+            border-left-color: #f44336;
+            background: #fef1f1;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+            background: #2196F3;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+        pre {
+            background: #f0f0f0;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+            font-size: 12px;
+        }
+        h1 { color: #333; }
+        h2 { color: #666; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>🧪 Teste da API de Notas</h1>
+    
+    <h2>1. Setup do Banco</h2>
+    <button onclick="testSetup()">Verificar/Criar Tabela</button>
+    <div id="setup-result"></div>
+    
+    <h2>2. Teste GET (Listar)</h2>
+    <button onclick="testGet()">Buscar todas as notas</button>
+    <div id="get-result"></div>
+    
+    <h2>3. Teste POST (Criar)</h2>
+    <button onclick="testPost()">Criar nova nota</button>
+    <div id="post-result"></div>
+    
+    <h2>4. Teste PUT (Atualizar)</h2>
+    <button onclick="testPut()">Atualizar primeira nota</button>
+    <div id="put-result"></div>
+    
+    <h2>5. Teste DELETE (Deletar)</h2>
+    <button onclick="testDelete()">Deletar primeira nota</button>
+    <div id="delete-result"></div>
+
+    <script>
+        const API_URL = 'http://localhost/Sistema_de_notas/api/notas.php';
+        const SETUP_URL = 'http://localhost/Sistema_de_notas/api/setup.php';
+        
+        async function testSetup() {
+            try {
+                const res = await fetch(SETUP_URL);
+                const data = await res.json();
+                document.getElementById('setup-result').innerHTML = 
+                    `<div class="test success"><h3>✅ Setup OK</h3><pre>${JSON.stringify(data, null, 2)}</pre></div>`;
+            } catch (err) {
+                document.getElementById('setup-result').innerHTML = 
+                    `<div class="test error"><h3>❌ Erro</h3><pre>${err.message}</pre></div>`;
+            }
+        }
+        
+        async function testGet() {
+            try {
+                const res = await fetch(API_URL);
+                const data = await res.json();
+                document.getElementById('get-result').innerHTML = 
+                    `<div class="test success"><h3>✅ GET OK (${data.length} notas)</h3><pre>${JSON.stringify(data, null, 2)}</pre></div>`;
+            } catch (err) {
+                document.getElementById('get-result').innerHTML = 
+                    `<div class="test error"><h3>❌ Erro</h3><pre>${err.message}</pre></div>`;
+            }
+        }
+        
+        async function testPost() {
+            try {
+                const res = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        title: 'Nota de Teste ' + new Date().toLocaleTimeString(),
+                        content: 'Conteúdo gerado pelo teste',
+                        color: 0,
+                        pinned: false,
+                        tags: ['teste']
+                    })
+                });
+                const data = await res.json();
+                if (data.error) throw new Error(data.error);
+                document.getElementById('post-result').innerHTML = 
+                    `<div class="test success"><h3>✅ POST OK (ID: ${data.id})</h3><pre>${JSON.stringify(data, null, 2)}</pre></div>`;
+            } catch (err) {
+                document.getElementById('post-result').innerHTML = 
+                    `<div class="test error"><h3>❌ Erro</h3><pre>${err.message}</pre></div>`;
+            }
+        }
+        
+        async function testPut() {
+            try {
+                const notasRes = await fetch(API_URL);
+                const notas = await notasRes.json();
+                
+                if (!notas.length) {
+                    throw new Error('Nenhuma nota encontrada');
+                }
+                
+                const nota = notas[0];
+                const res = await fetch(`${API_URL}?id=${nota.id}`, {
+                    method: 'PUT',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        title: 'Atualizada em ' + new Date().toLocaleTimeString(),
+                        content: nota.content,
+                        color: nota.color,
+                        pinned: nota.pinned,
+                        tags: nota.tags
+                    })
+                });
+                const data = await res.json();
+                if (data.error) throw new Error(data.error);
+                document.getElementById('put-result').innerHTML = 
+                    `<div class="test success"><h3>✅ PUT OK</h3><pre>${JSON.stringify(data, null, 2)}</pre></div>`;
+            } catch (err) {
+                document.getElementById('put-result').innerHTML = 
+                    `<div class="test error"><h3>❌ Erro</h3><pre>${err.message}</pre></div>`;
+            }
+        }
+        
+        async function testDelete() {
+            try {
+                const notasRes = await fetch(API_URL);
+                const notas = await notasRes.json();
+                
+                if (!notas.length) {
+                    throw new Error('Nenhuma nota encontrada');
+                }
+                
+                const nota = notas[notas.length - 1];
+                const res = await fetch(`${API_URL}?id=${nota.id}`, {
+                    method: 'DELETE'
+                });
+                const data = await res.json();
+                if (data.error) throw new Error(data.error);
+                document.getElementById('delete-result').innerHTML = 
+                    `<div class="test success"><h3>✅ DELETE OK</h3><pre>${JSON.stringify(data, null, 2)}</pre></div>`;
+            } catch (err) {
+                document.getElementById('delete-result').innerHTML = 
+                    `<div class="test error"><h3>❌ Erro</h3><pre>${err.message}</pre></div>`;
+            }
+        }
+    </script>
+</body>
+</html>

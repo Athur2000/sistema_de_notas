@@ -1,0 +1,188 @@
+[2026-03-08 00:33:40] REQUEST: GET /Sistema_de_notas/api/notas.php | Body: []
+[2026-03-08 00:34:04] REQUEST: POST /Sistema_de_notas/api/notas.php | Body: {"title":"","content":"","color":3,"pinned":false,"created_at":"2026-03-07T23:34:04.084Z","tags":[]}
+[2026-03-08 00:34:04] INSERT: Tentando inserir nota
+[2026-03-08 00:34:04] INSERT: Nota criada com ID 9
+[2026-03-08 00:34:09] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=9 | Body: {"title":"Teste 2","content":"","color":3,"pinned":0,"tags":[],"id":9}
+[2026-03-08 00:34:09] UPDATE: Atualizando nota ID 9
+[2026-03-08 00:34:09] UPDATE: Nota ID 9 atualizada
+[2026-03-08 00:34:18] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=9 | Body: {"title":"Teste 2","content":"Isto \u00e9 um teste","color":3,"pinned":0,"tags":[],"id":9}
+[2026-03-08 00:34:18] UPDATE: Atualizando nota ID 9
+[2026-03-08 00:34:18] UPDATE: Nota ID 9 atualizada
+[2026-03-08 00:34:18] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=9 | Body: {"title":"Teste 2","content":"Isto \u00e9 um teste","color":3,"pinned":0,"tags":[],"id":9}
+[2026-03-08 00:34:18] UPDATE: Atualizando nota ID 9
+[2026-03-08 00:34:18] UPDATE: Nota ID 9 atualizada
+[2026-03-08 00:34:51] REQUEST: GET /Sistema_de_notas/api/notas.php | Body: []
+[2026-03-08 00:34:54] REQUEST: POST /Sistema_de_notas/api/notas.php | Body: {"title":"Nota de Teste 20:34:54","content":"Conte\u00fado gerado pelo teste","color":0,"pinned":false,"tags":["teste"]}
+[2026-03-08 00:34:54] INSERT: Tentando inserir nota
+[2026-03-08 00:34:54] INSERT: Nota criada com ID 10
+[2026-03-08 00:34:56] REQUEST: GET /Sistema_de_notas/api/notas.php | Body: []
+[2026-03-08 00:34:56] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=10 | Body: {"title":"Atualizada em 20:34:56","content":"Conte\u00fado gerado pelo teste","color":0,"pinned":0,"tags":["teste"]}
+[2026-03-08 00:34:56] UPDATE: Atualizando nota ID 10
+[2026-03-08 00:34:56] UPDATE: Nota ID 10 atualizada
+[2026-03-08 00:34:59] REQUEST: GET /Sistema_de_notas/api/notas.php | Body: []
+[2026-03-08 00:34:59] REQUEST: DELETE /Sistema_de_notas/api/notas.php?id=8 | Body: []
+[2026-03-08 00:34:59] DELETE: Deletando nota ID 8
+[2026-03-08 00:34:59] DELETE: Nota ID 8 deletada
+[2026-03-08 00:36:02] REQUEST: GET /Sistema_de_notas/api/notas.php | Body: []
+[2026-03-08 00:36:16] REQUEST: DELETE /Sistema_de_notas/api/notas.php?id=10 | Body: []
+[2026-03-08 00:36:16] DELETE: Deletando nota ID 10
+[2026-03-08 00:36:16] DELETE: Nota ID 10 deletada
+[2026-03-08 00:36:18] REQUEST: POST /Sistema_de_notas/api/notas.php | Body: {"title":"","content":"","color":4,"pinned":false,"created_at":"2026-03-07T23:36:18.218Z","tags":[]}
+[2026-03-08 00:36:18] INSERT: Tentando inserir nota
+[2026-03-08 00:36:18] INSERT: Nota criada com ID 11
+[2026-03-08 00:36:26] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=11 | Body: {"title":"Teste 3","content":"","color":1,"pinned":0,"tags":[],"id":11}
+[2026-03-08 00:36:26] UPDATE: Atualizando nota ID 11
+[2026-03-08 00:36:26] UPDATE: Nota ID 11 atualizada
+[2026-03-08 00:36:33] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=11 | Body: {"title":"Teste 3","content":"Isto \u00e9 um teste","color":1,"pinned":0,"tags":[],"id":11}
+[2026-03-08 00:36:33] UPDATE: Atualizando nota ID 11
+[2026-03-08 00:36:33] UPDATE: Nota ID 11 atualizada
+[2026-03-08 00:36:34] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=11 | Body: {"title":"Teste 3","content":"Isto \u00e9 um teste","color":1,"pinned":0,"tags":[],"id":11}
+[2026-03-08 00:36:34] UPDATE: Atualizando nota ID 11
+[2026-03-08 00:36:34] UPDATE: Nota ID 11 atualizada
+[2026-03-08 00:37:20] REQUEST: GET /Sistema_de_notas/api/notas.php | Body: []
+[2026-03-08 00:37:21] REQUEST: POST /Sistema_de_notas/api/notas.php | Body: {"title":"","content":"","color":1,"pinned":false,"created_at":"2026-03-07T23:37:21.967Z","tags":[]}
+[2026-03-08 00:37:21] INSERT: Tentando inserir nota
+[2026-03-08 00:37:21] INSERT: Nota criada com ID 12
+[2026-03-08 00:37:24] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=12 | Body: {"title":"","content":"","color":4,"pinned":0,"tags":[],"id":12}
+[2026-03-08 00:37:24] UPDATE: Atualizando nota ID 12
+[2026-03-08 00:37:24] UPDATE: Nota ID 12 atualizada
+[2026-03-08 00:37:25] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=12 | Body: {"title":"","content":"","color":3,"pinned":0,"tags":[],"id":12}
+[2026-03-08 00:37:25] UPDATE: Atualizando nota ID 12
+[2026-03-08 00:37:25] UPDATE: Nota ID 12 atualizada
+[2026-03-08 00:37:31] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=12 | Body: {"title":"Teste 4","content":"","color":3,"pinned":0,"tags":[],"id":12}
+[2026-03-08 00:37:31] UPDATE: Atualizando nota ID 12
+[2026-03-08 00:37:31] UPDATE: Nota ID 12 atualizada
+[2026-03-08 00:37:40] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=12 | Body: {"title":"Teste 4","content":"Isto ainda \u00e9 um teste","color":3,"pinned":0,"tags":[],"id":12}
+[2026-03-08 00:37:40] UPDATE: Atualizando nota ID 12
+[2026-03-08 00:37:40] UPDATE: Nota ID 12 atualizada
+[2026-03-08 00:37:40] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=12 | Body: {"title":"Teste 4","content":"Isto ainda \u00e9 um teste","color":3,"pinned":0,"tags":[],"id":12}
+[2026-03-08 00:37:40] UPDATE: Atualizando nota ID 12
+[2026-03-08 00:37:40] UPDATE: Nota ID 12 atualizada
+[2026-03-08 00:37:53] REQUEST: GET /Sistema_de_notas/api/notas.php | Body: []
+[2026-03-08 00:37:56] REQUEST: DELETE /Sistema_de_notas/api/notas.php?id=12 | Body: []
+[2026-03-08 00:37:56] DELETE: Deletando nota ID 12
+[2026-03-08 00:37:56] DELETE: Nota ID 12 deletada
+[2026-03-08 00:37:59] REQUEST: DELETE /Sistema_de_notas/api/notas.php?id=11 | Body: []
+[2026-03-08 00:37:59] DELETE: Deletando nota ID 11
+[2026-03-08 00:37:59] DELETE: Nota ID 11 deletada
+[2026-03-08 00:49:05] ERRO: Invalid JSON body
+[2026-03-08 00:49:07] REQUEST: POST /Sistema_de_notas/api/notas.php | Body: {"title":"","content":"","color":0,"pinned":false,"createdAt":"2026-03-07T23:49:07.749Z","tags":[]}
+[2026-03-08 00:49:07] INSERT: Tentando inserir nota
+[2026-03-08 00:49:07] INSERT: Nota criada com ID 13
+[2026-03-08 00:49:18] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=13 | Body: {"title":"Relatorio do dia","content":"","color":1,"pinned":0,"tags":[]}
+[2026-03-08 00:49:18] UPDATE: Atualizando nota ID 13
+[2026-03-08 00:49:18] UPDATE: Nota ID 13 atualizada
+[2026-03-08 00:49:21] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=13 | Body: {"title":"Relat\u00f3rio do dia","content":"","color":1,"pinned":0,"tags":[]}
+[2026-03-08 00:49:21] UPDATE: Atualizando nota ID 13
+[2026-03-08 00:49:21] UPDATE: Nota ID 13 atualizada
+[2026-03-08 00:49:35] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=13 | Body: {"title":"Relat\u00f3rio do dia","content":"","color":1,"pinned":0,"tags":["relat\u00f3rio"]}
+[2026-03-08 00:49:35] UPDATE: Atualizando nota ID 13
+[2026-03-08 00:49:35] UPDATE: Nota ID 13 atualizada
+[2026-03-08 00:49:48] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=13 | Body: {"title":"Relat\u00f3rio do dia","content":"Fiz um sistema de notas","color":1,"pinned":0,"tags":["relat\u00f3rio"]}
+[2026-03-08 00:49:48] UPDATE: Atualizando nota ID 13
+[2026-03-08 00:49:48] UPDATE: Nota ID 13 atualizada
+[2026-03-08 00:49:49] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=13 | Body: {"title":"Relat\u00f3rio do dia","content":"Fiz um sistema de notas","color":1,"pinned":0,"tags":["relat\u00f3rio"]}
+[2026-03-08 00:49:49] UPDATE: Atualizando nota ID 13
+[2026-03-08 00:49:49] UPDATE: Nota ID 13 atualizada
+[2026-03-08 00:52:33] ERRO: Invalid JSON body
+[2026-03-08 00:52:56] REQUEST: GET /Sistema_de_notas/api/notas.php | Body: []
+[2026-03-08 00:53:16] REQUEST: POST /Sistema_de_notas/api/notas.php | Body: {"title":"test","content":"hello","color":2,"pinned":false,"tags":[]}
+[2026-03-08 00:53:16] INSERT: Tentando inserir nota
+[2026-03-08 00:53:16] INSERT: Nota criada com ID 14
+[2026-03-08 00:53:24] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=14 | Body: {"title":"updated","content":"bye","color":3,"pinned":true,"tags":["foo"]}
+[2026-03-08 00:53:24] UPDATE: Atualizando nota ID 14
+[2026-03-08 00:53:24] UPDATE: Nota ID 14 atualizada
+[2026-03-08 00:53:31] REQUEST: DELETE /Sistema_de_notas/api/notas.php?id=14 | Body: []
+[2026-03-08 00:53:31] DELETE: Deletando nota ID 14
+[2026-03-08 00:53:31] DELETE: Nota ID 14 deletada
+[2026-03-08 02:32:06] REQUEST: GET /Sistema_de_notas/api/notas.php | Body: []
+[2026-03-08 02:32:10] REQUEST: DELETE /Sistema_de_notas/api/notas.php?id=13 | Body: []
+[2026-03-08 02:32:10] DELETE: Deletando nota ID 13
+[2026-03-08 02:32:10] DELETE: Nota ID 13 deletada
+[2026-03-08 02:33:09] REQUEST: POST /Sistema_de_notas/api/notas.php | Body: {"title":"","content":"","color":3,"pinned":false,"createdAt":"2026-03-08T01:33:09.679Z","tags":[]}
+[2026-03-08 02:33:09] INSERT: Tentando inserir nota
+[2026-03-08 02:33:09] INSERT: Nota criada com ID 15
+[2026-03-08 02:33:21] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"","content":"","color":2,"pinned":0,"tags":[]}
+[2026-03-08 02:33:21] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:33:21] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:33:25] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Batima","content":"","color":2,"pinned":0,"tags":[]}
+[2026-03-08 02:33:25] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:33:25] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:33:31] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"","color":2,"pinned":0,"tags":[]}
+[2026-03-08 02:33:31] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:33:31] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:33:36] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"","color":2,"pinned":0,"tags":["pessoal"]}
+[2026-03-08 02:33:36] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:33:36] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:33:39] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"","color":2,"pinned":0,"tags":["pessoal","projeto"]}
+[2026-03-08 02:33:39] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:33:39] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:33:52] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"Este sistema foi feito pa\\","color":2,"pinned":0,"tags":["pessoal","projeto"]}
+[2026-03-08 02:33:52] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:33:52] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:33:54] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"Este sistema foi feito pa","color":2,"pinned":0,"tags":["pessoal","projeto"]}
+[2026-03-08 02:33:54] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:33:54] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:34:00] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"Este sistema foi feito para ","color":2,"pinned":0,"tags":["pessoal","projeto"]}
+[2026-03-08 02:34:00] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:34:00] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:34:23] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"Este sistema foi projetado ","color":2,"pinned":0,"tags":["pessoal","projeto"]}
+[2026-03-08 02:34:23] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:34:23] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:34:28] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"Este sistema foi projetado para anotar s","color":2,"pinned":0,"tags":["pessoal","projeto"]}
+[2026-03-08 02:34:28] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:34:28] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:34:32] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"Este sistema foi projetado para anotar seus ","color":2,"pinned":0,"tags":["pessoal","projeto"]}
+[2026-03-08 02:34:32] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:34:32] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:34:47] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"Este sistema foi projetado para anotar seus o que voc\u00ea quiser","color":2,"pinned":0,"tags":["pessoal","projeto"]}
+[2026-03-08 02:34:47] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:34:47] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:34:47] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"Este sistema foi projetado para anotar seus o que voc\u00ea quiser","color":2,"pinned":0,"tags":["pessoal","projeto"]}
+[2026-03-08 02:34:47] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:34:47] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:34:49] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"Este sistema foi projetado para anotar seus o que voc\u00ea quiser","color":2,"pinned":true,"tags":["pessoal","projeto"]}
+[2026-03-08 02:34:49] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:34:49] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:34:51] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"Este sistema foi projetado para anotar seus o que voc\u00ea quiser","color":2,"pinned":false,"tags":["pessoal","projeto"]}
+[2026-03-08 02:34:51] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:34:51] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:34:54] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=15 | Body: {"title":"Meu sistema","content":"Este sistema foi projetado para anotar seus o que voc\u00ea quiser","color":2,"pinned":true,"tags":["pessoal","projeto"]}
+[2026-03-08 02:34:54] UPDATE: Atualizando nota ID 15
+[2026-03-08 02:34:54] UPDATE: Nota ID 15 atualizada
+[2026-03-08 02:34:58] REQUEST: DELETE /Sistema_de_notas/api/notas.php?id=15 | Body: []
+[2026-03-08 02:34:58] DELETE: Deletando nota ID 15
+[2026-03-08 02:34:58] DELETE: Nota ID 15 deletada
+[2026-03-08 02:41:15] REQUEST: POST /Sistema_de_notas/api/notas.php | Body: {"title":"","content":"","color":4,"pinned":false,"createdAt":"2026-03-08T01:41:15.928Z","tags":[]}
+[2026-03-08 02:41:15] INSERT: Tentando inserir nota
+[2026-03-08 02:41:15] INSERT: Nota criada com ID 16
+[2026-03-08 02:41:20] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=16 | Body: {"title":"teste\n","content":"","color":4,"pinned":0,"tags":[]}
+[2026-03-08 02:41:20] UPDATE: Atualizando nota ID 16
+[2026-03-08 02:41:20] UPDATE: Nota ID 16 atualizada
+[2026-03-08 02:41:20] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=16 | Body: {"title":"teste\n","content":"","color":4,"pinned":0,"tags":[]}
+[2026-03-08 02:41:20] UPDATE: Atualizando nota ID 16
+[2026-03-08 02:41:20] UPDATE: Nota ID 16 atualizada
+[2026-03-08 02:41:21] REQUEST: POST /Sistema_de_notas/api/notas.php | Body: {"title":"","content":"","color":4,"pinned":false,"createdAt":"2026-03-08T01:41:21.852Z","tags":[]}
+[2026-03-08 02:41:21] INSERT: Tentando inserir nota
+[2026-03-08 02:41:21] INSERT: Nota criada com ID 17
+[2026-03-08 02:41:27] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=17 | Body: {"title":"almo\u00e7o","content":"","color":4,"pinned":0,"tags":[]}
+[2026-03-08 02:41:27] UPDATE: Atualizando nota ID 17
+[2026-03-08 02:41:27] UPDATE: Nota ID 17 atualizada
+[2026-03-08 02:41:30] REQUEST: POST /Sistema_de_notas/api/notas.php | Body: {"title":"","content":"","color":3,"pinned":false,"createdAt":"2026-03-08T01:41:30.084Z","tags":[]}
+[2026-03-08 02:41:30] INSERT: Tentando inserir nota
+[2026-03-08 02:41:30] INSERT: Nota criada com ID 18
+[2026-03-08 02:41:35] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=18 | Body: {"title":"viagem\n","content":"","color":3,"pinned":0,"tags":[]}
+[2026-03-08 02:41:35] UPDATE: Atualizando nota ID 18
+[2026-03-08 02:41:35] UPDATE: Nota ID 18 atualizada
+[2026-03-08 02:41:35] REQUEST: PUT /Sistema_de_notas/api/notas.php?id=18 | Body: {"title":"viagem\n","content":"","color":3,"pinned":0,"tags":[]}
+[2026-03-08 02:41:35] UPDATE: Atualizando nota ID 18
+[2026-03-08 02:41:35] UPDATE: Nota ID 18 atualizada
+[2026-03-08 02:41:43] REQUEST: DELETE /Sistema_de_notas/api/notas.php?id=18 | Body: []
+[2026-03-08 02:41:43] DELETE: Deletando nota ID 18
+[2026-03-08 02:41:43] DELETE: Nota ID 18 deletada
+[2026-03-08 02:41:45] REQUEST: DELETE /Sistema_de_notas/api/notas.php?id=17 | Body: []
+[2026-03-08 02:41:45] DELETE: Deletando nota ID 17
+[2026-03-08 02:41:45] DELETE: Nota ID 17 deletada
+[2026-03-08 02:41:47] REQUEST: DELETE /Sistema_de_notas/api/notas.php?id=16 | Body: []
+[2026-03-08 02:41:47] DELETE: Deletando nota ID 16
+[2026-03-08 02:41:47] DELETE: Nota ID 16 deletada
